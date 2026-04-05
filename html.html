@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uvaish Digital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #fff;
+    margin: 0;
+}
+
+section { padding: 80px 20px; text-align: center; }
+
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 span { color: #22c55e; }
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#6366f1,#22c55e);
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.price {
+    font-size: 28px;
+    color: #22c55e;
+}
+
+.cta {
+    background: #1e293b;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #22c55e;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.6s;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div>
+<h1>Helping Local Businesses <span>Grow Online</span></h1>
+<p>I build websites for gyms, shops, coaching classes, salons, and local businesses.</p>
+<a href="#contact" class="btn">Hire Me Now</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<div class="card fade">
+<h3>Business Websites</h3>
+<p>Modern websites to attract more customers</p>
+</div>
+<div class="card fade">
+<h3>WhatsApp Integration</h3>
+<p>Get direct leads from your website</p>
+</div>
+<div class="card fade">
+<h3>Fast Performance</h3>
+<p>Quick loading & smooth experience</p>
+</div>
+</div>
+</section>
+
+<!-- RESULTS -->
+<section>
+<h2>Results</h2>
+<div class="grid">
+<div class="card fade">
+<h3>Gym Website</h3>
+<p>Increased WhatsApp inquiries</p>
+</div>
+<div class="card fade">
+<h3>Shop Website</h3>
+<p>More local customers through Google</p>
+</div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<h2>Pricing</h2>
+<div class="grid">
+<div class="card fade">
+<h3>Basic</h3>
+<p class="price">₹5,000</p>
+<p>1 Page Website</p>
+<p>Mobile Friendly</p>
+<p>Delivery in 5 Days</p>
+</div>
+
+<div class="card fade">
+<h3>Standard</h3>
+<p class="price">₹9,000</p>
+<p>Up to 5 Pages</p>
+<p>WhatsApp Integration</p>
+</div>
+
+<div class="card fade">
+<h3>Premium</h3>
+<p class="price">₹15,000</p>
+<p>Full Business Website</p>
+<p>Support Included</p>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Need a Website That Brings Customers?</h2>
+<p>Professional business website delivered within 5 days</p>
+<a href="https://wa.me/919824482605" class="btn">Chat on WhatsApp</a>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: <a href="mailto:uvaishdigital@gmail.com">uvaishdigital@gmail.com</a></p>
+<p>Serving businesses in Patan & nearby areas</p>
+</section>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919824482605" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+
+faders.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
